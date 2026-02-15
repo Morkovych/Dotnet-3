@@ -14,7 +14,7 @@ var host = Host.CreateDefaultBuilder()
         services.Configure<CalculatorOptions>(
             ctx.Configuration.GetSection("CalculatorOptions"));
         services.AddScoped<ICalculatorService, CalculatorService>();
-        services.AddTransient<DemoApplication>();
+        services.AddSingleton<DemoApplication>();
     })
     .Build();
 
